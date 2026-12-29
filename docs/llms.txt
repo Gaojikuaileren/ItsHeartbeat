@@ -1,0 +1,38 @@
+# ItsHeartbeat
+
+> ItsHeartbeat is a small Windows app that puts one breathing light per Claude or Codex session into the taskbar, so that you see at once which one is working, which one is waiting for you and which one is done.
+
+- Needs Windows 11 on x64, and the Claude app, Claude Code or Codex on the same PC.
+- Status: not released yet. It is coming to the Microsoft Store. One-time purchase, no subscription.
+- Lights: yellow = waiting for an approval or an answer, green = done and not looked at yet, blue = working, red = failed (Codex only). Claude is the group on the left, Codex the group on the right. A click opens the session.
+- Three bars show the use of the processor, the memory and the graphics memory. Nearly full is red.
+- If the taskbar hides itself, a soft glow at the edge of the screen shows the most urgent state.
+- How it works: it reads the files in which Claude and Codex keep the state of their sessions. It installs nothing in them, uses no tokens and changes nothing.
+- Limits: Codex, and Claude Code in a terminal, do not record that a turn ended with a question, so it shows as done. A major update of Claude or Codex can break the lights until ItsHeartbeat is updated.
+- No network connections, no telemetry, no accounts, no ads. The interface has no words.
+- Independent product by GaojiKuaileren, not affiliated with Anthropic or OpenAI. Source of these facts: https://itsheartbeat.pages.dev/. All pages in one file: https://itsheartbeat.pages.dev/llms-full.txt
+
+## Manual
+
+- [Getting started](https://itsheartbeat.pages.dev/docs/getting-started/index.md): Start ItsHeartbeat, find the lights in the taskbar, open a session with a click and have it start with Windows.
+- [What the lights mean](https://itsheartbeat.pages.dev/docs/lights/index.md): The colours of the lights, why Claude is on the left and Codex on the right, in which order they stand, and when a light goes away.
+- [Processor, memory and graphics memory](https://itsheartbeat.pages.dev/docs/bars/index.md): Three small bars next to the lights show how full the processor, the memory and the graphics memory are, and which programs use the most.
+- [When the taskbar is hidden](https://itsheartbeat.pages.dev/docs/hidden-taskbar/index.md): If your taskbar hides itself, a soft glow at the edge of the screen shows the most urgent state of your Claude and Codex sessions.
+- [Icon reference](https://itsheartbeat.pages.dev/docs/icons/index.md): Every icon in the menu of ItsHeartbeat and what it does: open, mark as seen, idle sessions, bars, size, start with Windows and quit.
+- [How it knows what a session is doing](https://itsheartbeat.pages.dev/docs/how-it-knows/index.md): ItsHeartbeat reads the files that Claude and Codex keep on your PC. It does not use the network and changes nothing in them.
+- [What ItsHeartbeat cannot see](https://itsheartbeat.pages.dev/docs/limits/index.md): An honest list of the cases in which a light is late, shows something else or does not appear at all.
+
+## Guides
+
+- [How to notice that Claude Code or Codex is waiting for you](https://itsheartbeat.pages.dev/guides/know-when-ai-needs-you/index.md): The built-in notifications of Claude Code and Codex on Windows, what they cover and what they miss, and what a light in the taskbar adds.
+- [Run several AI coding sessions at once without losing track](https://itsheartbeat.pages.dev/guides/several-sessions/index.md): What helps when three or more Claude and Codex sessions work at the same time: separate folders, clear titles, and one place that shows who waits.
+
+## Questions and policies
+
+- [Questions and answers](https://itsheartbeat.pages.dev/faq/index.md): Short answers about ItsHeartbeat: which AI apps it works with, what the lights mean, several screens, tokens, updates and privacy.
+- [Privacy policy](https://itsheartbeat.pages.dev/privacy/index.md): ItsHeartbeat collects no data about you and makes no network connections. What it reads stays on your PC.
+- [Support](https://itsheartbeat.pages.dev/support/index.md): How to get help with ItsHeartbeat, what to write in a report, and who makes it.
+
+## Elsewhere
+
+- [GitHub](https://github.com/Gaojikuaileren/ItsHeartbeat): manual, news and issue reports

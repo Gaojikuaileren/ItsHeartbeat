@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+<title>How it knows what a session is doing · ItsHeartbeat</title>
+<meta name="description" content="ItsHeartbeat reads the files that Claude and Codex keep on your PC. It does not use the network and changes nothing in them." />
+<link rel="canonical" href="https://itsheartbeat.pages.dev/docs/how-it-knows/" />
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+<meta name="author" content="GaojiKuaileren" />
+<meta name="theme-color" content="#0e1211" />
+<meta name="color-scheme" content="dark" />
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48" />
+<link rel="icon" href="/icon-192.png" type="image/png" sizes="192x192" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+<link rel="manifest" href="/site.webmanifest" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="ItsHeartbeat" />
+<meta property="og:title" content="How it knows what a session is doing" />
+<meta property="og:description" content="ItsHeartbeat reads the files that Claude and Codex keep on your PC. It does not use the network and changes nothing in them." />
+<meta property="og:url" content="https://itsheartbeat.pages.dev/docs/how-it-knows/" />
+<meta property="og:image" content="https://itsheartbeat.pages.dev/og.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="ItsHeartbeat. The status bar for vibe coding." />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="alternate" type="text/markdown" href="/docs/how-it-knows/index.md" />
+<link rel="stylesheet" href="/mobile-base.css" />
+<script src="/mobile-base.js"></script>
+<link rel="stylesheet" href="/site.css" />
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://itsheartbeat.pages.dev/#organization","name":"GaojiKuaileren","url":"https://itsheartbeat.pages.dev/","email":"freeketchup@icloud.com","logo":{"@type":"ImageObject","url":"https://itsheartbeat.pages.dev/icon-512.png","width":512,"height":512},"sameAs":["https://github.com/Gaojikuaileren/ItsHeartbeat"]},{"@type":"SoftwareApplication","@id":"https://itsheartbeat.pages.dev/#software","name":"ItsHeartbeat","description":"ItsHeartbeat is a small Windows app that puts one breathing light per Claude or Codex session into the taskbar, so that you see at once which one is working, which one is waiting for you and which one is done.","url":"https://itsheartbeat.pages.dev/","applicationCategory":"DeveloperApplication","operatingSystem":"Windows 11","processorRequirements":"x64","image":"https://itsheartbeat.pages.dev/icon-512.png","screenshot":"https://itsheartbeat.pages.dev/og.png","softwareHelp":"https://itsheartbeat.pages.dev/docs/","author":{"@id":"https://itsheartbeat.pages.dev/#organization"},"publisher":{"@id":"https://itsheartbeat.pages.dev/#organization"},"featureList":["One light per Claude or Codex session in the Windows taskbar","Yellow when a session needs an approval or an answer, green when it is done","A click on a light opens that session","Claude and Codex at the same time, told apart by their place","Bars for processor, memory and graphics memory","Works on every screen and with a taskbar that hides itself","Interface without words, the same in every language","No network connections, no telemetry, no accounts"]},{"@type":"TechArticle","@id":"https://itsheartbeat.pages.dev/docs/how-it-knows/#webpage","url":"https://itsheartbeat.pages.dev/docs/how-it-knows/","name":"How it knows what a session is doing","description":"ItsHeartbeat reads the files that Claude and Codex keep on your PC. It does not use the network and changes nothing in them.","inLanguage":"en","isPartOf":{"@id":"https://itsheartbeat.pages.dev/#website"},"about":{"@id":"https://itsheartbeat.pages.dev/#software"},"datePublished":"2026-12-30","dateModified":"2026-12-30","breadcrumb":{"@id":"https://itsheartbeat.pages.dev/docs/how-it-knows/#breadcrumb"},"headline":"How it knows what a session is doing","author":{"@id":"https://itsheartbeat.pages.dev/#organization"}},{"@type":"BreadcrumbList","@id":"https://itsheartbeat.pages.dev/docs/how-it-knows/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://itsheartbeat.pages.dev/"},{"@type":"ListItem","position":2,"name":"Manual","item":"https://itsheartbeat.pages.dev/docs/"},{"@type":"ListItem","position":3,"name":"How it works","item":"https://itsheartbeat.pages.dev/docs/how-it-knows/"}]}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap">
+  <a class="brand" href="/"><img class="mark" src="/icon-192.png" alt="" width="34" height="34" /><span>ItsHeartbeat</span></a>
+  <nav aria-label="Main"><a href="/docs/" aria-current="true">Manual</a><a href="/guides/">Guides</a><a href="/faq/">FAQ</a><a href="https://github.com/Gaojikuaileren/ItsHeartbeat" target="_blank" rel="noopener">GitHub</a></nav>
+</div></header>
+<main id="main">
+<div class="wrap page with-side"><nav class="side" aria-label="Manual"><a href="/docs/getting-started/">Getting started</a><a href="/docs/lights/">The lights</a><a href="/docs/bars/">The bars</a><a href="/docs/hidden-taskbar/">Hidden taskbar</a><a href="/docs/icons/">Icon reference</a><a href="/docs/how-it-knows/" aria-current="page">How it works</a><a href="/docs/limits/">Limits</a></nav><article class="selectable"><p class="crumbs"><a href="/">Home</a> / <a href="/docs/">Manual</a> / <span>How it works</span></p><h1>How it knows what a session is doing</h1><p class="lede">ItsHeartbeat reads the files that Claude and Codex keep on your PC. It does not use the network and changes nothing in them.</p><aside class="callout callout-key"><p class="callout-t">In short</p><p>ItsHeartbeat only reads files on your PC. It does not talk to Claude or Codex, needs no login and no key, and uses none of your tokens.</p></aside>
+<p>Claude and Codex both keep the state of their sessions in files on your PC, because their own windows need it. ItsHeartbeat reads these:</p>
+<div class="table-wrap"><table><thead><tr><th>App</th><th>Files</th><th>Used for</th></tr></thead><tbody><tr><td>Claude Code</td><td><code>.claude\sessions</code> in your user folder</td><td>Working, waiting or idle</td></tr><tr><td>Claude app</td><td>Its list of sessions and its log</td><td>Whether it has a question, whether you have looked at a session, and approvals that the app asks for itself</td></tr><tr><td>Codex</td><td>The databases and session logs in <code>.codex</code> in your user folder</td><td>Working, waiting, done or failed, and which session a subtask belongs to</td></tr></tbody></table></div>
+<p>The bars come from Windows, from the same counters as in the Task Manager.</p>
+<p>ItsHeartbeat changes none of these files and no settings of Claude or Codex. What it stores is written in the <a href="/privacy/">privacy policy</a>.</p>
+<h2 id="after-an-update-of-claude-or-codex">After an update of Claude or Codex<a class="hlink" href="#after-an-update-of-claude-or-codex" aria-label="Link to this section">#</a></h2>
+<p>These files are not made for other programs. A major update of Claude or Codex can change them, and the lights may then be wrong or stay away until ItsHeartbeat is updated. If you see that, please <a href="https://github.com/Gaojikuaileren/ItsHeartbeat/issues" target="_blank" rel="noopener">report it</a>.</p></article></div>
+</main>
+<footer><div class="wrap">
+  <p>ItsHeartbeat is a small Windows app that puts one breathing light per Claude or Codex session into the taskbar, so that you see at once which one is working, which one is waiting for you and which one is done.</p>
+  <nav aria-label="Footer"><a href="/docs/">Manual</a><a href="/guides/">Guides</a><a href="/faq/">FAQ</a><a href="/privacy/">Privacy</a><a href="/support/">Support</a><a href="https://github.com/Gaojikuaileren/ItsHeartbeat" target="_blank" rel="noopener">GitHub</a><a href="/llms.txt">llms.txt</a></nav>
+  <p class="small">© 2026 GaojiKuaileren. ItsHeartbeat is an independent product and is not affiliated with Anthropic or OpenAI. Claude is a trademark of Anthropic, Windows of Microsoft. Names of other products belong to their owners.</p>
+</div></footer>
+</body>
+</html>
