@@ -345,7 +345,7 @@ All of them, because it has no words of its own. The menu has only icons, and th
 
 ### Where can I get it?
 
-It is coming to the Microsoft Store. You will pay once, there is no subscription.
+In the [Microsoft Store](https://apps.microsoft.com/detail/9NJZ8W3N058Q). You pay once, there is no subscription.
 
 ## The lights
 

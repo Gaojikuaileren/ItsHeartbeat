@@ -4,7 +4,7 @@
 
 ItsHeartbeat is a small Windows app that puts one breathing light per Claude or Codex session into the taskbar, so that you see at once which one is working, which one is waiting for you and which one is done. A click on a light opens that session.
 
-> **Coming to the Microsoft Store.** You will pay once, there is no subscription.
+> **[Get it from the Microsoft Store](https://apps.microsoft.com/detail/9NJZ8W3N058Q).** You pay once, there is no subscription.
 >
 > [Website](https://itsheartbeat.pages.dev/) · [Manual](https://itsheartbeat.pages.dev/docs/) · [Questions and answers](https://itsheartbeat.pages.dev/faq/) · [Report a problem](https://github.com/Gaojikuaileren/ItsHeartbeat/issues)
 

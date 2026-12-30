@@ -38,6 +38,7 @@ main>.hero.wrap{padding-top:36px}
 .hero .lede{margin-top:18px}
 .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
 .btn{display:inline-flex;align-items:center;min-height:48px;padding:10px 22px;border-radius:9px;background:var(--text);color:#0c0c0e;font-weight:600;font-size:16px;text-decoration:none}
+.btn .ms{width:20px;height:20px;margin-right:11px;flex:none}
 a.btn:hover{background:#fff}
 .btn.ghost,.btn.soon{background:none;color:var(--text);border:1px solid #4a4c52}
 a.btn.ghost:hover{background:var(--panel-hi)}

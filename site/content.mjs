@@ -12,7 +12,7 @@ export const SITE = {
     "ItsHeartbeat is a small Windows app that puts one breathing light per Claude or Codex session into the taskbar, " +
     "so that you see at once which one is working, which one is waiting for you and which one is done.",
 
-  store: "", // the Microsoft Store address; while it is empty the site says "Coming to the Microsoft Store"
+  store: "https://apps.microsoft.com/detail/9NJZ8W3N058Q", // the Microsoft Store address; while it is empty the site says "Coming to the Microsoft Store"
   github: "https://github.com/Gaojikuaileren/ItsHeartbeat",
   email: "freeketchup@icloud.com",
   publisher: "GaojiKuaileren",

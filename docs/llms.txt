@@ -3,7 +3,7 @@
 > ItsHeartbeat is a small Windows app that puts one breathing light per Claude or Codex session into the taskbar, so that you see at once which one is working, which one is waiting for you and which one is done.
 
 - Needs Windows 11 on x64, and the Claude app, Claude Code or Codex on the same PC.
-- Status: not released yet. It is coming to the Microsoft Store. One-time purchase, no subscription.
+- Status: available in the Microsoft Store (https://apps.microsoft.com/detail/9NJZ8W3N058Q). One-time purchase, no subscription.
 - Lights: yellow = waiting for an approval or an answer, green = done and not looked at yet, blue = working, red = failed (Codex only). Claude is the group on the left, Codex the group on the right. A click opens the session.
 - Three bars show the use of the processor, the memory and the graphics memory. Nearly full is red.
 - If the taskbar hides itself, a soft glow at the edge of the screen shows the most urgent state.

@@ -79,8 +79,10 @@ function jsonLd(page) {
 const SIGN = { wait: '<path d="M12 6.4v6.8M12 17.4v.1"/>', ask: '<path d="M9 9.2a3 3 0 1 1 4.6 2.5c-1 .7-1.6 1.2-1.6 2.3M12 17.6v.1"/>', done: '<path d="M7.2 11.8l3.4 3.3 6.2-6.3"/>', fail: '<path d="M8.4 8.4l7.2 7.2M15.6 8.4l-7.2 7.2"/>', run: "" };
 const light = (state, sign = state) => `<span class="light ${state}"><svg viewBox="0 0 24 24" aria-hidden="true">${SIGN[sign]}</svg></span>`;
 const MARK = `<img class="mark" src="/icon-192.png" alt="" width="34" height="34" />`;
+// The Microsoft logo, in its own four colours.
+const MS_LOGO = `<svg class="ms" viewBox="0 0 21 21" aria-hidden="true"><path fill="#f25022" d="M0 0h10v10H0z"/><path fill="#7fba00" d="M11 0h10v10H11z"/><path fill="#00a4ef" d="M0 11h10v10H0z"/><path fill="#ffb900" d="M11 11h10v10H11z"/></svg>`;
 const CTA = SITE.store
-  ? `<a class="btn" href="${SITE.store}" target="_blank" rel="noopener">Get it from the Microsoft Store</a>`
+  ? `<a class="btn" href="${SITE.store}" target="_blank" rel="noopener">${MS_LOGO}Get it from the Microsoft Store</a>`
   : `<span class="btn soon">Coming to the Microsoft Store</span>`;
 
 function shell(page) {
@@ -296,7 +298,7 @@ write("llms.txt", `# ${SITE.name}
 > ${SITE.boilerplate}
 
 - Needs ${SITE.os} on x64, and the Claude app, Claude Code or Codex on the same PC.
-- Status: ${SITE.store ? `available in the Microsoft Store: ${SITE.store}` : "not released yet. It is coming to the Microsoft Store."} One-time purchase, no subscription.
+- Status: ${SITE.store ? `available in the Microsoft Store (${SITE.store}).` : "not released yet. It is coming to the Microsoft Store."} One-time purchase, no subscription.
 - Lights: yellow = waiting for an approval or an answer, green = done and not looked at yet, blue = working, red = failed (Codex only). Claude is the group on the left, Codex the group on the right. A click opens the session.
 - Three bars show the use of the processor, the memory and the graphics memory. Nearly full is red.
 - If the taskbar hides itself, a soft glow at the edge of the screen shows the most urgent state.
